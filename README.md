@@ -133,7 +133,7 @@ Daftar kurasi sumber daya AI untuk developer dan UMKM Indonesia: model yang paha
 
 Entri disusun menurut abjad. Harga dan metode pembayaran dapat berubah, cek halaman penyedia. Pengelola daftar ini juga mengelola Ezkielyna, lihat pengungkapan di bagian Footnotes.
 
-- [Ezkielyna](https://ezkielyna.store/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-indonesia) - Gateway API AI independen berformat OpenAI dan Anthropic, saldo mulai $0,5 lewat QRIS, DANA, GoPay, atau USDT.
+- [Ezkielyna](https://ezkielyna.store/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-indonesia) - Gateway API AI independen berformat OpenAI dan Anthropic, saldo mulai $0,5 lewat QRIS, DANA, GoPay, atau USDT. Ada [6 model gratis](https://ezkielyna.store/free-models?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-indonesia) sampai 30 juta token per hari, terbuka setelah total top up minimal $3.
 - [Flaz Cloud AI Gateway](https://flaz.id/en/ai-services) - Gateway API berformat OpenAI, isi saldo mulai Rp10.000 lewat QRIS, virtual account, atau Flaz Wallet.
 - [Google AI Studio](https://aistudio.google.com) - Akses Gemini API dengan kuota gratis, Indonesia termasuk [wilayah yang didukung](https://ai.google.dev/gemini-api/docs/available-regions).
 - [Kiosapi.id](https://kiosapi.id) - Gateway API berformat OpenAI dan Anthropic, isi saldo mulai Rp10.000 lewat QRIS, e-wallet, virtual account, atau kartu.
