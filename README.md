@@ -139,6 +139,7 @@ Entri disusun menurut abjad. Harga dan metode pembayaran dapat berubah, cek hala
 - [Kiosapi.id](https://kiosapi.id) - Gateway API berformat OpenAI dan Anthropic, isi saldo mulai Rp10.000 lewat QRIS, e-wallet, virtual account, atau kartu.
 - [Nexotao](https://www.nexotao.com) - Gateway API berformat OpenAI dan Anthropic dengan saldo Rupiah, isi saldo lewat QRIS mulai Rp10.000.
 - [OpenRouter](https://openrouter.ai) - Gateway global ratusan model, bayar dengan kartu kredit atau kripto (USDC), ada model gratis dengan batas harian.
+- [SuperToken](https://supertoken.id/pricing/) - Gateway API AI prabayar yang kompatibel dengan format OpenAI dan Anthropic, dengan 20 model berbayar aktif; paket mulai Rp5.000 dibayar lewat QRIS, Virtual Account, kartu debit, atau USDC (Base dan BEP-20).
 
 ## MCP dan Agen AI
 
